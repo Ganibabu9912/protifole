@@ -1,0 +1,35 @@
+.home-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem;
+  background-color: #0e0e0e;
+  color: white;
+}
+
+.text-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.green {
+  color: #00ff99;
+}
+
+.text-content button {
+  padding: 0.8rem 1.5rem;
+  background-color: #00ff99;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.image-content img {
+  border-radius: 50%;
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  box-shadow: 0 0 15px #00ff99;
+}
